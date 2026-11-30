@@ -5,7 +5,7 @@
     "subject": "Windows / COM / MFC",
     "price": "500 din",
     "condition": "Used",
-    "image": "images/essential-com.webp",
+    "image": "images:essential-com.webp",
     "sold": false
   },
   {
@@ -14,7 +14,7 @@
     "subject": "Windows / COM / MFC",
     "price": "500 din",
     "condition": "Used",
-    "image": "images/visual-cpp-mfc-programming-by-example.webp",
+    "image": "images:visual-cpp-mfc-programming-by-example.webp",
     "sold": false
   },
   {
@@ -23,7 +23,7 @@
     "subject": "Windows / COM / MFC",
     "price": "500 din",
     "condition": "Used",
-    "image": "images/atl-internals.webp",
+    "image": "images:atl-internals.webp",
     "sold": false
   },
   {
@@ -32,7 +32,7 @@
     "subject": "Windows / COM / MFC",
     "price": "500 din",
     "condition": "Used",
-    "image": "images/mfc-internals.webp",
+    "image": "images:mfc-internals.webp",
     "sold": false
   },
   {
@@ -41,7 +41,7 @@
     "subject": "Windows / COM / MFC",
     "price": "500 din",
     "condition": "Used",
-    "image": "images/the-mfc-answer-book.webp",
+    "image": "images:the-mfc-answer-book.webp",
     "sold": false
   },
   {
@@ -50,7 +50,7 @@
     "subject": "Other Languages",
     "price": "500 din",
     "condition": "Used",
-    "image": "images/turbo-pascal-5-5-zbirka.webp",
+    "image": "images:turbo-pascal-5-5-zbirka.webp",
     "sold": false
   },
   {
@@ -59,7 +59,7 @@
     "subject": "Graphics",
     "price": "1000 din",
     "condition": "Used",
-    "image": "images/opengl-praktikum.webp",
+    "image": "images:opengl-praktikum.webp",
     "sold": false
   },
   {
@@ -68,7 +68,7 @@
     "subject": "Windows / COM / MFC",
     "price": "1000 din",
     "condition": "Used",
-    "image": "images/extending-the-mfc-library.webp",
+    "image": "images:extending-the-mfc-library.webp",
     "sold": false
   },
   {
@@ -77,7 +77,7 @@
     "subject": "Windows / COM / MFC",
     "price": "1000 din",
     "condition": "Used",
-    "image": "images/effective-com.webp",
+    "image": "images:effective-com.webp",
     "sold": false
   },
   {
@@ -86,7 +86,7 @@
     "subject": "Windows / COM / MFC",
     "price": "1000 din",
     "condition": "Used",
-    "image": "images/mfc-black-book.webp",
+    "image": "images:mfc-black-book.webp",
     "sold": false
   },
   {
@@ -95,7 +95,7 @@
     "subject": "Java",
     "price": "1000 din",
     "condition": "Used",
-    "image": "images/programski-jezik-java.webp",
+    "image": "images:programski-jezik-java.webp",
     "sold": false
   },
   {
@@ -104,7 +104,7 @@
     "subject": "C++",
     "price": "1000 din",
     "condition": "Used",
-    "image": "images/oop-na-jeziku-cpp.webp",
+    "image": "images:oop-na-jeziku-cpp.webp",
     "sold": false
   },
   {
@@ -113,7 +113,7 @@
     "subject": "Systems & Low-Level",
     "price": "700 din",
     "condition": "Used",
-    "image": "images/pc-interfejsi.webp",
+    "image": "images:pc-interfejsi.webp",
     "sold": false
   },
   {
@@ -122,7 +122,7 @@
     "subject": "Windows / COM / MFC",
     "price": "700 din",
     "condition": "Used",
-    "image": "images/naucite-mfc-cpp-klase.webp",
+    "image": "images:naucite-mfc-cpp-klase.webp",
     "sold": false
   },
   {
@@ -131,7 +131,7 @@
     "subject": "Networking",
     "price": "700 din",
     "condition": "Used",
-    "image": "images/naucite-za-21-dan-tcp-ip.webp",
+    "image": "images:naucite-za-21-dan-tcp-ip.webp",
     "sold": false
   },
   {
@@ -140,7 +140,7 @@
     "subject": "Software Architecture",
     "price": "700 din",
     "condition": "Used",
-    "image": "images/gotova-resenja-oop.webp",
+    "image": "images:gotova-resenja-oop.webp",
     "sold": false
   },
   {
@@ -149,7 +149,7 @@
     "subject": ".NET & C#",
     "price": "700 din",
     "condition": "Used",
-    "image": "images/programiranje-interfejsa-u-csharp.webp",
+    "image": "images:programiranje-interfejsa-u-csharp.webp",
     "sold": false
   },
   {
@@ -158,7 +158,7 @@
     "subject": "Windows / COM / MFC",
     "price": "1500 din",
     "condition": "Used",
-    "image": "images/vcpp-mfc-extensions-by-example.webp",
+    "image": "images:vcpp-mfc-extensions-by-example.webp",
     "sold": false
   },
   {
@@ -167,7 +167,7 @@
     "subject": "Algorithms & Math",
     "price": "2500 din",
     "condition": "Used",
-    "image": "images/diskretna-matematika-sa-kombinatorikom.webp",
+    "image": "images:diskretna-matematika-sa-kombinatorikom.webp",
     "sold": false
   },
   {
@@ -176,7 +176,7 @@
     "subject": "Networking",
     "price": "2000 din",
     "condition": "Used",
-    "image": "images/racunarske-mreze-tanenbaum.webp",
+    "image": "images:racunarske-mreze-tanenbaum.webp",
     "sold": false
   },
   {
@@ -185,7 +185,7 @@
     "subject": "Systems & Low-Level",
     "price": "3000 din",
     "condition": "Used",
-    "image": "images/smart-card-handbook.webp",
+    "image": "images:smart-card-handbook.webp",
     "sold": false
   },
   {
@@ -194,7 +194,7 @@
     "subject": "Algorithms & Math",
     "price": "50 EUR",
     "condition": "Used",
-    "image": "images/introduction-to-algorithms.webp",
+    "image": "images:introduction-to-algorithms.webp",
     "sold": false
   },
   {
@@ -203,7 +203,7 @@
     "subject": "C++",
     "price": "1500 din",
     "condition": "Used",
-    "image": "images/cpp-primer.webp",
+    "image": "images:cpp-primer.webp",
     "sold": false
   },
   {
@@ -212,7 +212,7 @@
     "subject": "C++",
     "price": "1000 din",
     "condition": "Used",
-    "image": "images/the-cpp-programming-language.webp",
+    "image": "images:the-cpp-programming-language.webp",
     "sold": false
   },
   {
@@ -221,7 +221,7 @@
     "subject": "C++",
     "price": "500 din",
     "condition": "Used",
-    "image": "images/essential-cpp.webp",
+    "image": "images:essential-cpp.webp",
     "sold": false
   },
   {
@@ -230,7 +230,7 @@
     "subject": "C++",
     "price": "1200 din",
     "condition": "Used",
-    "image": "images/inside-the-cpp-object-model.webp",
+    "image": "images:inside-the-cpp-object-model.webp",
     "sold": false
   },
   {
@@ -239,7 +239,7 @@
     "subject": "C++",
     "price": "500 din",
     "condition": "Used",
-    "image": "images/cpp-gems.webp",
+    "image": "images:cpp-gems.webp",
     "sold": false
   },
   {
@@ -248,7 +248,7 @@
     "subject": "C++",
     "price": "1000 din",
     "condition": "Used",
-    "image": "images/cpp-templates-complete-guide.webp",
+    "image": "images:cpp-templates-complete-guide.webp",
     "sold": false
   },
   {
@@ -257,7 +257,7 @@
     "subject": "C++",
     "price": "500 din",
     "condition": "Used",
-    "image": "images/generic-programming-and-the-stl.webp",
+    "image": "images:generic-programming-and-the-stl.webp",
     "sold": false
   },
   {
@@ -266,7 +266,7 @@
     "subject": "C++",
     "price": "800 din",
     "condition": "Used",
-    "image": "images/stl-tutorial-and-reference-guide.webp",
+    "image": "images:stl-tutorial-and-reference-guide.webp",
     "sold": false
   },
   {
@@ -275,7 +275,7 @@
     "subject": "C++",
     "price": "500 din",
     "condition": "Used",
-    "image": "images/cpp-faqs.webp",
+    "image": "images:cpp-faqs.webp",
     "sold": false
   },
   {
@@ -284,7 +284,7 @@
     "subject": "C++",
     "price": "500 din",
     "condition": "Used",
-    "image": "images/cpp-programming-style.webp",
+    "image": "images:cpp-programming-style.webp",
     "sold": false
   },
   {
@@ -293,7 +293,7 @@
     "subject": "C++",
     "price": "500 din",
     "condition": "Used",
-    "image": "images/cpp-strategies-and-tactics.webp",
+    "image": "images:cpp-strategies-and-tactics.webp",
     "sold": false
   },
   {
@@ -302,7 +302,7 @@
     "subject": "C++",
     "price": "500 din",
     "condition": "Used",
-    "image": "images/advanced-cpp-programming-styles.webp",
+    "image": "images:advanced-cpp-programming-styles.webp",
     "sold": false
   },
   {
@@ -311,7 +311,7 @@
     "subject": "C++",
     "price": "1000 din",
     "condition": "Used",
-    "image": "images/multi-paradigm-design-for-cpp.webp",
+    "image": "images:multi-paradigm-design-for-cpp.webp",
     "sold": false
   },
   {
@@ -320,7 +320,7 @@
     "subject": "C++",
     "price": "1500 din",
     "condition": "Used",
-    "image": "images/efficient-cpp.webp",
+    "image": "images:efficient-cpp.webp",
     "sold": false
   },
   {
@@ -329,7 +329,7 @@
     "subject": "C++",
     "price": "1000 din",
     "condition": "Used",
-    "image": "images/large-scale-cpp-software-design.webp",
+    "image": "images:large-scale-cpp-software-design.webp",
     "sold": false
   },
   {
@@ -338,7 +338,7 @@
     "subject": "Software Architecture",
     "price": "1000 din",
     "condition": "Used",
-    "image": "images/designing-oo-cpp-booch-method.webp",
+    "image": "images:designing-oo-cpp-booch-method.webp",
     "sold": false
   },
   {
@@ -347,7 +347,7 @@
     "subject": "C++",
     "price": "700 din",
     "condition": "Used",
-    "image": "images/taming-cpp.webp",
+    "image": "images:taming-cpp.webp",
     "sold": false
   },
   {
@@ -356,7 +356,7 @@
     "subject": "C++",
     "price": "1000 din",
     "condition": "Used",
-    "image": "images/no-bugs-c-cpp.webp",
+    "image": "images:no-bugs-c-cpp.webp",
     "sold": false
   },
   {
@@ -365,7 +365,7 @@
     "subject": "C++",
     "price": "500 din",
     "condition": "Used",
-    "image": "images/cpp-gui-programming-with-qt3.webp",
+    "image": "images:cpp-gui-programming-with-qt3.webp",
     "sold": false
   },
   {
@@ -374,7 +374,7 @@
     "subject": "Windows / COM / MFC",
     "price": "500 din",
     "condition": "Used",
-    "image": "images/programming-windows-95.webp",
+    "image": "images:programming-windows-95.webp",
     "sold": false
   },
   {
@@ -383,7 +383,7 @@
     "subject": "Windows / COM / MFC",
     "price": "500 din",
     "condition": "Used",
-    "image": "images/advanced-windows.webp",
+    "image": "images:advanced-windows.webp",
     "sold": false
   },
   {
@@ -392,7 +392,7 @@
     "subject": "Windows / COM / MFC",
     "price": "500 din",
     "condition": "Used",
-    "image": "images/win32-system-programming.webp",
+    "image": "images:win32-system-programming.webp",
     "sold": false
   },
   {
@@ -401,7 +401,7 @@
     "subject": "Windows / COM / MFC",
     "price": "500 din",
     "condition": "Used",
-    "image": "images/win32-system-services.webp",
+    "image": "images:win32-system-services.webp",
     "sold": false
   },
   {
@@ -410,7 +410,7 @@
     "subject": "Windows / COM / MFC",
     "price": "500 din",
     "condition": "Used",
-    "image": "images/multithreading-applications-in-win32.webp",
+    "image": "images:multithreading-applications-in-win32.webp",
     "sold": false
   },
   {
@@ -419,7 +419,7 @@
     "subject": "Windows / COM / MFC",
     "price": "500 din",
     "condition": "Used",
-    "image": "images/programming-windows-95-with-mfc.webp",
+    "image": "images:programming-windows-95-with-mfc.webp",
     "sold": false
   },
   {
@@ -428,7 +428,7 @@
     "subject": "Windows / COM / MFC",
     "price": "1200 din",
     "condition": "Used",
-    "image": "images/visual-cpp-5-biblija.webp",
+    "image": "images:visual-cpp-5-biblija.webp",
     "sold": false
   },
   {
@@ -437,7 +437,7 @@
     "subject": "Windows / COM / MFC",
     "price": "1000 din",
     "condition": "Used",
-    "image": "images/building-internet-apps-visual-cpp.webp",
+    "image": "images:building-internet-apps-visual-cpp.webp",
     "sold": false
   },
   {
@@ -446,7 +446,7 @@
     "subject": "Windows / COM / MFC",
     "price": "500 din",
     "condition": "Used",
-    "image": "images/com-idl-interface-design.webp",
+    "image": "images:com-idl-interface-design.webp",
     "sold": false
   },
   {
@@ -455,7 +455,7 @@
     "subject": "Windows / COM / MFC",
     "price": "1000 din",
     "condition": "Used",
-    "image": "images/essential-idl.webp",
+    "image": "images:essential-idl.webp",
     "sold": false
   },
   {
@@ -464,7 +464,7 @@
     "subject": "Windows / COM / MFC",
     "price": "600 din",
     "condition": "Used",
-    "image": "images/developers-workshop-com-atl-3.webp",
+    "image": "images:developers-workshop-com-atl-3.webp",
     "sold": false
   },
   {
@@ -473,7 +473,7 @@
     "subject": "Windows / COM / MFC",
     "price": "600 din",
     "condition": "Used",
-    "image": "images/beginning-atl-3-com-programming.webp",
+    "image": "images:beginning-atl-3-com-programming.webp",
     "sold": false
   },
   {
@@ -482,7 +482,7 @@
     "subject": "Windows / COM / MFC",
     "price": "700 din",
     "condition": "Used",
-    "image": "images/professional-atl-com-programming.webp",
+    "image": "images:professional-atl-com-programming.webp",
     "sold": false
   },
   {
@@ -491,7 +491,7 @@
     "subject": "Windows / COM / MFC",
     "price": "600 din",
     "condition": "Used",
-    "image": "images/microsoft-windows-internals.webp",
+    "image": "images:microsoft-windows-internals.webp",
     "sold": false
   },
   {
@@ -500,7 +500,7 @@
     "subject": "Security",
     "price": "500 din",
     "condition": "Used",
-    "image": "images/rootkits-windows-kernel.webp",
+    "image": "images:rootkits-windows-kernel.webp",
     "sold": false
   },
   {
@@ -509,7 +509,7 @@
     "subject": "Networking",
     "price": "500 din",
     "condition": "Used",
-    "image": "images/communications-programming-windows-95.webp",
+    "image": "images:communications-programming-windows-95.webp",
     "sold": false
   },
   {
@@ -518,7 +518,7 @@
     "subject": "Networking",
     "price": "500 din",
     "condition": "Used",
-    "image": "images/win32-network-programming.webp",
+    "image": "images:win32-network-programming.webp",
     "sold": false
   },
   {
@@ -527,7 +527,7 @@
     "subject": "Windows / COM / MFC",
     "price": "1000 din",
     "condition": "Used",
-    "image": "images/steal-this-code.webp",
+    "image": "images:steal-this-code.webp",
     "sold": false
   },
   {
@@ -536,7 +536,7 @@
     "subject": "Java",
     "price": "1000 din",
     "condition": "Used",
-    "image": "images/java-network-programming.webp",
+    "image": "images:java-network-programming.webp",
     "sold": false
   },
   {
@@ -545,7 +545,7 @@
     "subject": "Java",
     "price": "800 din",
     "condition": "Used",
-    "image": "images/java-thread-programming.webp",
+    "image": "images:java-thread-programming.webp",
     "sold": false
   },
   {
@@ -554,7 +554,7 @@
     "subject": "Java",
     "price": "800 din",
     "condition": "Used",
-    "image": "images/java-2-network-protocols-black-book.webp",
+    "image": "images:java-2-network-protocols-black-book.webp",
     "sold": false
   },
   {
@@ -563,7 +563,7 @@
     "subject": "Java",
     "price": "700 din",
     "condition": "Used",
-    "image": "images/concurrent-programming-in-java.webp",
+    "image": "images:concurrent-programming-in-java.webp",
     "sold": false
   },
   {
@@ -572,7 +572,7 @@
     "subject": "Systems & Low-Level",
     "price": "700 din",
     "condition": "Used",
-    "image": "images/programming-with-unix-threads.webp",
+    "image": "images:programming-with-unix-threads.webp",
     "sold": false
   },
   {
@@ -581,7 +581,7 @@
     "subject": "Systems & Low-Level",
     "price": "500 din",
     "condition": "Used",
-    "image": "images/writing-unix-device-drivers.webp",
+    "image": "images:writing-unix-device-drivers.webp",
     "sold": false
   },
   {
@@ -590,7 +590,7 @@
     "subject": "Systems & Low-Level",
     "price": "1500 din",
     "condition": "Used",
-    "image": "images/dissecting-dos.webp",
+    "image": "images:dissecting-dos.webp",
     "sold": false
   },
   {
@@ -599,7 +599,7 @@
     "subject": "Systems & Low-Level",
     "price": "500 din",
     "condition": "Used",
-    "image": "images/inner-loops.webp",
+    "image": "images:inner-loops.webp",
     "sold": false
   },
   {
@@ -608,7 +608,7 @@
     "subject": "Algorithms & Math",
     "price": "2000 din",
     "condition": "Used",
-    "image": "images/analysis-of-algorithms.webp",
+    "image": "images:analysis-of-algorithms.webp",
     "sold": false
   },
   {
@@ -617,7 +617,7 @@
     "subject": "Algorithms & Math",
     "price": "3000 din",
     "condition": "Used",
-    "image": "images/combinatorial-algorithms.webp",
+    "image": "images:combinatorial-algorithms.webp",
     "sold": false
   },
   {
@@ -626,7 +626,7 @@
     "subject": "Algorithms & Math",
     "price": "3000 din",
     "condition": "Used",
-    "image": "images/file-structures.webp",
+    "image": "images:file-structures.webp",
     "sold": false
   },
   {
@@ -635,7 +635,7 @@
     "subject": "Algorithms & Math",
     "price": "700 din",
     "condition": "Used",
-    "image": "images/error-control-coding.webp",
+    "image": "images:error-control-coding.webp",
     "sold": false
   },
   {
@@ -644,7 +644,7 @@
     "subject": "Web & Databases",
     "price": "500 din",
     "condition": "Used",
-    "image": "images/baze-podataka.webp",
+    "image": "images:baze-podataka.webp",
     "sold": false
   },
   {
@@ -653,7 +653,7 @@
     "subject": "Software Architecture",
     "price": "700 din",
     "condition": "Used",
-    "image": "images/ooad-with-applications.webp",
+    "image": "images:ooad-with-applications.webp",
     "sold": false
   },
   {
@@ -662,7 +662,7 @@
     "subject": "Systems & Low-Level",
     "price": "2000 din",
     "condition": "Used",
-    "image": "images/compiler-construction.webp",
+    "image": "images:compiler-construction.webp",
     "sold": false
   },
   {
@@ -671,7 +671,7 @@
     "subject": "Web & Databases",
     "price": "500 din",
     "condition": "Used",
-    "image": "images/php-mysql-website-programming.webp",
+    "image": "images:php-mysql-website-programming.webp",
     "sold": false
   },
   {
@@ -680,7 +680,7 @@
     "subject": ".NET & C#",
     "price": "400 din",
     "condition": "Used",
-    "image": "images/microsoft-dotnet-framework-programming.webp",
+    "image": "images:microsoft-dotnet-framework-programming.webp",
     "sold": false
   },
   {
@@ -689,7 +689,7 @@
     "subject": ".NET & C#",
     "price": "500 din",
     "condition": "Used",
-    "image": "images/csharp-izvornik.webp",
+    "image": "images:csharp-izvornik.webp",
     "sold": false
   },
   {
@@ -698,7 +698,7 @@
     "subject": "Graphics",
     "price": "600 din",
     "condition": "Used",
-    "image": "images/visual-basic-programiranje-grafike.webp",
+    "image": "images:visual-basic-programiranje-grafike.webp",
     "sold": false
   },
   {
@@ -707,7 +707,7 @@
     "subject": "Security",
     "price": "700 din",
     "condition": "Used",
-    "image": "images/digital-copyright-protection.webp",
+    "image": "images:digital-copyright-protection.webp",
     "sold": false
   }
 ]
