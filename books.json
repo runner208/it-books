@@ -1,0 +1,29 @@
+[
+  {
+    "title": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "subject": "Databases",
+    "price": "25 EUR",
+    "condition": "Good",
+    "image": "images/ddia.webp",
+    "sold": false
+  },
+  {
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "subject": "Software Engineering",
+    "price": "18 EUR",
+    "condition": "Like New",
+    "image": "images/clean-code.webp",
+    "sold": false
+  },
+  {
+    "title": "Computer Networking: A Top-Down Approach",
+    "author": "James Kurose, Keith Ross",
+    "subject": "Networking",
+    "price": "20 EUR",
+    "condition": "Used - Minor wear",
+    "image": "images/networking.webp",
+    "sold": true
+  }
+]

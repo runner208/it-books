@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IT Books for Sale</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900 min-h-screen">
+
+  <header class="bg-white border-b sticky top-0 z-10">
+    <div class="max-w-6xl mx-auto px-4 py-4">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-4">
+        <h1 class="text-2xl font-bold">IT Books for Sale</h1>
+        <span id="bookCount" class="text-sm text-gray-500">Loading...</span>
+      </div>
+
+      <!-- Search & Filters -->
+      <div class="flex flex-col md:flex-row gap-3">
+        <input
+          id="searchInput"
+          type="text"
+          placeholder="Search by title or author..."
+          class="flex-1 border rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+        />
+
+        <select
+          id="subjectFilter"
+          class="border rounded-lg px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+        >
+          <option value="all">All Subjects</option>
+        </select>
+
+        <label class="flex items-center gap-2 text-sm text-gray-700 cursor-pointer select-none px-1">
+          <input id="hideSold" type="checkbox" class="rounded" />
+          Hide sold
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-6">
+    <div id="bookGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    <p id="emptyState" class="hidden text-center text-gray-500 py-12">No books match your filters.</p>
+  </main>
+
+  <script>
+    const CONTACT_EMAIL = "YOUR_EMAIL@example.com"; // <-- Change this
+    let allBooks = [];
+
+    const grid = document.getElementById("bookGrid");
+    const emptyState = document.getElementById("emptyState");
+    const bookCount = document.getElementById("bookCount");
+    const searchInput = document.getElementById("searchInput");
+    const subjectFilter = document.getElementById("subjectFilter");
+    const hideSold = document.getElementById("hideSold");
+
+    async function init() {
+      const res = await fetch("books.json");
+      allBooks = await res.json();
+
+      // Populate subject dropdown automatically from your JSON
+      const subjects = [...new Set(allBooks.map(b => b.subject))].sort();
+      subjects.forEach(sub => {
+        const opt = document.createElement("option");
+        opt.value = sub;
+        opt.textContent = sub;
+        subjectFilter.appendChild(opt);
+      });
+
+      render();
+    }
+
+    function render() {
+      const query = searchInput.value.toLowerCase().trim();
+      const subject = subjectFilter.value;
+      const onlyAvailable = hideSold.checked;
+
+      const filtered = allBooks.filter(b => {
+        const matchesQuery =
+          b.title.toLowerCase().includes(query) ||
+          b.author.toLowerCase().includes(query);
+        const matchesSubject = subject === "all" || b.subject === subject;
+        const matchesSold = !onlyAvailable || !b.sold;
+        return matchesQuery && matchesSubject && matchesSold;
+      });
+
+      bookCount.textContent = `Showing ${filtered.length} of ${allBooks.length} books`;
+      grid.innerHTML = "";
+      emptyState.classList.toggle("hidden", filtered.length > 0);
+
+      filtered.forEach(book => {
+        const mailto = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("Interested in: " + book.title)}`;
+        const card = document.createElement("div");
+        card.className = `bg-white rounded-xl border overflow-hidden flex flex-col shadow-sm ${book.sold ? "opacity-60" : ""}`;
+
+        card.innerHTML = `
+          <div class="relative h-64 bg-gray-100 flex items-center justify-center overflow-hidden">
+            <img
+              src="${book.image}"
+              alt="${book.title}"
+              loading="lazy"
+              onerror="this.src='https://placehold.co/400x600?text=No+Photo'"
+              class="w-full h-full object-contain p-2"
+            />
+            ${book.sold ? '<span class="absolute top-2 right-2 bg-red-600 text-white text-xs font-semibold px-2.5 py-1 rounded-full">SOLD</span>' : ""}
+          </div>
+          <div class="p-4 flex flex-col flex-1">
+            <span class="text-xs font-medium text-blue-600 uppercase tracking-wide">${book.subject}</span>
+            <h2 class="text-lg font-semibold mt-1 leading-snug">${book.title}</h2>
+            <p class="text-sm text-gray-600 mt-0.5">${book.author}</p>
+            <p class="text-xs text-gray-500 mt-2">Condition: ${book.condition}</p>
+
+            <div class="mt-auto pt-4 flex items-center justify-between border-t border-gray-100">
+              <span class="text-lg font-bold">${book.price}</span>
+              ${
+                book.sold
+                  ? '<span class="text-sm text-gray-400 font-medium">Unavailable</span>'
+                  : `<a href="${mailto}" class="bg-blue-600 hover:bg-blue-700 text-white text-sm font-medium px-3.5 py-1.5 rounded-lg transition">Inquire</a>`
+              }
+            </div>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    searchInput.addEventListener("input", render);
+    subjectFilter.addEventListener("change", render);
+    hideSold.addEventListener("change", render);
+
+    init();
+  </script>
+</body>
+</html>
