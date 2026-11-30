@@ -1,29 +1,713 @@
 [
   {
-    "title": "Designing Data-Intensive Applications",
-    "author": "Martin Kleppmann",
-    "subject": "Databases",
-    "price": "25 EUR",
-    "condition": "Good",
-    "image": "images/ddia.webp",
+    "title": "Essential COM",
+    "author": "Don Box",
+    "subject": "Windows / COM / MFC",
+    "price": "500 din",
+    "condition": "Used",
+    "image": "images/essential-com.webp",
     "sold": false
   },
   {
-    "title": "Clean Code",
-    "author": "Robert C. Martin",
-    "subject": "Software Engineering",
-    "price": "18 EUR",
-    "condition": "Like New",
-    "image": "images/clean-code.webp",
+    "title": "Visual C++ MFC Programming by Example",
+    "author": "John E. Swanke",
+    "subject": "Windows / COM / MFC",
+    "price": "500 din",
+    "condition": "Used",
+    "image": "images/visual-cpp-mfc-programming-by-example.webp",
     "sold": false
   },
   {
-    "title": "Computer Networking: A Top-Down Approach",
-    "author": "James Kurose, Keith Ross",
+    "title": "ATL Internals",
+    "author": "Brent Rector, Chris Sells",
+    "subject": "Windows / COM / MFC",
+    "price": "500 din",
+    "condition": "Used",
+    "image": "images/atl-internals.webp",
+    "sold": false
+  },
+  {
+    "title": "MFC Internals",
+    "author": "George Shepherd, Scot Wingo",
+    "subject": "Windows / COM / MFC",
+    "price": "500 din",
+    "condition": "Used",
+    "image": "images/mfc-internals.webp",
+    "sold": false
+  },
+  {
+    "title": "The MFC Answer Book",
+    "author": "Eugène Kain",
+    "subject": "Windows / COM / MFC",
+    "price": "500 din",
+    "condition": "Used",
+    "image": "images/the-mfc-answer-book.webp",
+    "sold": false
+  },
+  {
+    "title": "Zbirka rešenih zadataka iz programiranja u programskom jeziku Turbo Pascal 5.5",
+    "author": "Ervin Varga",
+    "subject": "Other Languages",
+    "price": "500 din",
+    "condition": "Used",
+    "image": "images/turbo-pascal-5-5-zbirka.webp",
+    "sold": false
+  },
+  {
+    "title": "OpenGL praktikum",
+    "author": "Dragan Cvetković, Dragan Marković, Nenad Dulanović",
+    "subject": "Graphics",
+    "price": "1000 din",
+    "condition": "Used",
+    "image": "images/opengl-praktikum.webp",
+    "sold": false
+  },
+  {
+    "title": "Extending the MFC Library",
+    "author": "David A. Schmitt",
+    "subject": "Windows / COM / MFC",
+    "price": "1000 din",
+    "condition": "Used",
+    "image": "images/extending-the-mfc-library.webp",
+    "sold": false
+  },
+  {
+    "title": "Effective COM",
+    "author": "Don Box, Keith Brown, Tim Ewald, Chris Sells",
+    "subject": "Windows / COM / MFC",
+    "price": "1000 din",
+    "condition": "Used",
+    "image": "images/effective-com.webp",
+    "sold": false
+  },
+  {
+    "title": "MFC Black Book",
+    "author": "Al Williams",
+    "subject": "Windows / COM / MFC",
+    "price": "1000 din",
+    "condition": "Used",
+    "image": "images/mfc-black-book.webp",
+    "sold": false
+  },
+  {
+    "title": "Programski jezik Java (Prevod trećeg izdanja)",
+    "author": "Ken Arnold, James Gosling",
+    "subject": "Java",
+    "price": "1000 din",
+    "condition": "Used",
+    "image": "images/programski-jezik-java.webp",
+    "sold": false
+  },
+  {
+    "title": "Objektno orijentisano programiranje na jeziku C++",
+    "author": "Dragan Milićev",
+    "subject": "C++",
+    "price": "1000 din",
+    "condition": "Used",
+    "image": "images/oop-na-jeziku-cpp.webp",
+    "sold": false
+  },
+  {
+    "title": "PC Interfejsi",
+    "author": "Vojo Milanović",
+    "subject": "Systems & Low-Level",
+    "price": "700 din",
+    "condition": "Used",
+    "image": "images/pc-interfejsi.webp",
+    "sold": false
+  },
+  {
+    "title": "Naučite MFC C++ klase",
+    "author": "Shirley Wodtke",
+    "subject": "Windows / COM / MFC",
+    "price": "700 din",
+    "condition": "Used",
+    "image": "images/naucite-mfc-cpp-klase.webp",
+    "sold": false
+  },
+  {
+    "title": "Naučite za 21 dan TCP/IP",
+    "author": "Brian Komar",
     "subject": "Networking",
-    "price": "20 EUR",
-    "condition": "Used - Minor wear",
-    "image": "images/networking.webp",
-    "sold": true
+    "price": "700 din",
+    "condition": "Used",
+    "image": "images/naucite-za-21-dan-tcp-ip.webp",
+    "sold": false
+  },
+  {
+    "title": "Gotova rešenja: Elementi objektno orijentisanog softvera",
+    "author": "Erich Gamma, Richard Helm",
+    "subject": "Software Architecture",
+    "price": "700 din",
+    "condition": "Used",
+    "image": "images/gotova-resenja-oop.webp",
+    "sold": false
+  },
+  {
+    "title": "Programiranje interfejsa u C#-u",
+    "author": "Vojo Milanović",
+    "subject": ".NET & C#",
+    "price": "700 din",
+    "condition": "Used",
+    "image": "images/programiranje-interfejsa-u-csharp.webp",
+    "sold": false
+  },
+  {
+    "title": "VC++ MFC Extensions by Example",
+    "author": "John E. Swanke",
+    "subject": "Windows / COM / MFC",
+    "price": "1500 din",
+    "condition": "Used",
+    "image": "images/vcpp-mfc-extensions-by-example.webp",
+    "sold": false
+  },
+  {
+    "title": "Diskretna matematika sa kombinatorikom (Prevod drugog izdanja)",
+    "author": "James A. Anderson",
+    "subject": "Algorithms & Math",
+    "price": "2500 din",
+    "condition": "Used",
+    "image": "images/diskretna-matematika-sa-kombinatorikom.webp",
+    "sold": false
+  },
+  {
+    "title": "Računarske mreže (Prevod četvrtog izdanja)",
+    "author": "Andrew S. Tanenbaum",
+    "subject": "Networking",
+    "price": "2000 din",
+    "condition": "Used",
+    "image": "images/racunarske-mreze-tanenbaum.webp",
+    "sold": false
+  },
+  {
+    "title": "Smart Card Handbook",
+    "author": "Wolfgang Rankl, Wolfgang Effing",
+    "subject": "Systems & Low-Level",
+    "price": "3000 din",
+    "condition": "Used",
+    "image": "images/smart-card-handbook.webp",
+    "sold": false
+  },
+  {
+    "title": "Introduction to Algorithms",
+    "author": "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein",
+    "subject": "Algorithms & Math",
+    "price": "50 EUR",
+    "condition": "Used",
+    "image": "images/introduction-to-algorithms.webp",
+    "sold": false
+  },
+  {
+    "title": "C++ Primer",
+    "author": "Stanley B. Lippman, Josée Lajoie",
+    "subject": "C++",
+    "price": "1500 din",
+    "condition": "Used",
+    "image": "images/cpp-primer.webp",
+    "sold": false
+  },
+  {
+    "title": "The C++ Programming Language (Special Edition)",
+    "author": "Bjarne Stroustrup",
+    "subject": "C++",
+    "price": "1000 din",
+    "condition": "Used",
+    "image": "images/the-cpp-programming-language.webp",
+    "sold": false
+  },
+  {
+    "title": "Essential C++",
+    "author": "Stanley B. Lippman",
+    "subject": "C++",
+    "price": "500 din",
+    "condition": "Used",
+    "image": "images/essential-cpp.webp",
+    "sold": false
+  },
+  {
+    "title": "Inside the C++ Object Model",
+    "author": "Stanley B. Lippman",
+    "subject": "C++",
+    "price": "1200 din",
+    "condition": "Used",
+    "image": "images/inside-the-cpp-object-model.webp",
+    "sold": false
+  },
+  {
+    "title": "C++ Gems",
+    "author": "Stanley B. Lippman",
+    "subject": "C++",
+    "price": "500 din",
+    "condition": "Used",
+    "image": "images/cpp-gems.webp",
+    "sold": false
+  },
+  {
+    "title": "C++ Templates: The Complete Guide",
+    "author": "David Vandevoorde, Nicolai M. Josuttis",
+    "subject": "C++",
+    "price": "1000 din",
+    "condition": "Used",
+    "image": "images/cpp-templates-complete-guide.webp",
+    "sold": false
+  },
+  {
+    "title": "Generic Programming and the STL",
+    "author": "Matthew H. Austern",
+    "subject": "C++",
+    "price": "500 din",
+    "condition": "Used",
+    "image": "images/generic-programming-and-the-stl.webp",
+    "sold": false
+  },
+  {
+    "title": "STL Tutorial and Reference Guide",
+    "author": "David R. Musser, Atul Saini",
+    "subject": "C++",
+    "price": "800 din",
+    "condition": "Used",
+    "image": "images/stl-tutorial-and-reference-guide.webp",
+    "sold": false
+  },
+  {
+    "title": "C++ FAQs",
+    "author": "Marshall P. Cline, Greg A. Lomow",
+    "subject": "C++",
+    "price": "500 din",
+    "condition": "Used",
+    "image": "images/cpp-faqs.webp",
+    "sold": false
+  },
+  {
+    "title": "C++ Programming Style",
+    "author": "Tom Cargill",
+    "subject": "C++",
+    "price": "500 din",
+    "condition": "Used",
+    "image": "images/cpp-programming-style.webp",
+    "sold": false
+  },
+  {
+    "title": "C++ Strategies and Tactics",
+    "author": "Robert B. Murray",
+    "subject": "C++",
+    "price": "500 din",
+    "condition": "Used",
+    "image": "images/cpp-strategies-and-tactics.webp",
+    "sold": false
+  },
+  {
+    "title": "Advanced C++ Programming Styles and Idioms",
+    "author": "James O. Coplien",
+    "subject": "C++",
+    "price": "500 din",
+    "condition": "Used",
+    "image": "images/advanced-cpp-programming-styles.webp",
+    "sold": false
+  },
+  {
+    "title": "Multi-Paradigm Design for C++",
+    "author": "James O. Coplien",
+    "subject": "C++",
+    "price": "1000 din",
+    "condition": "Used",
+    "image": "images/multi-paradigm-design-for-cpp.webp",
+    "sold": false
+  },
+  {
+    "title": "Efficient C++: Performance Programming Techniques",
+    "author": "Dov Bulka, David Mayhew",
+    "subject": "C++",
+    "price": "1500 din",
+    "condition": "Used",
+    "image": "images/efficient-cpp.webp",
+    "sold": false
+  },
+  {
+    "title": "Large-Scale C++ Software Design",
+    "author": "John Lakos",
+    "subject": "C++",
+    "price": "1000 din",
+    "condition": "Used",
+    "image": "images/large-scale-cpp-software-design.webp",
+    "sold": false
+  },
+  {
+    "title": "Designing Object-Oriented C++ Applications Using the Booch Method",
+    "author": "Robert C. Martin",
+    "subject": "Software Architecture",
+    "price": "1000 din",
+    "condition": "Used",
+    "image": "images/designing-oo-cpp-booch-method.webp",
+    "sold": false
+  },
+  {
+    "title": "Taming C++",
+    "author": "Jiri Soukup",
+    "subject": "C++",
+    "price": "700 din",
+    "condition": "Used",
+    "image": "images/taming-cpp.webp",
+    "sold": false
+  },
+  {
+    "title": "No Bugs! : Delivering Error-Free Code in C and C++",
+    "author": "David Thielen",
+    "subject": "C++",
+    "price": "1000 din",
+    "condition": "Used",
+    "image": "images/no-bugs-c-cpp.webp",
+    "sold": false
+  },
+  {
+    "title": "C++ GUI Programming with Qt 3",
+    "author": "Jasmin Blanchette, Mark Summerfield",
+    "subject": "C++",
+    "price": "500 din",
+    "condition": "Used",
+    "image": "images/cpp-gui-programming-with-qt3.webp",
+    "sold": false
+  },
+  {
+    "title": "Programming Windows 95",
+    "author": "Charles Petzold",
+    "subject": "Windows / COM / MFC",
+    "price": "500 din",
+    "condition": "Used",
+    "image": "images/programming-windows-95.webp",
+    "sold": false
+  },
+  {
+    "title": "Advanced Windows",
+    "author": "Jeffrey Richter",
+    "subject": "Windows / COM / MFC",
+    "price": "500 din",
+    "condition": "Used",
+    "image": "images/advanced-windows.webp",
+    "sold": false
+  },
+  {
+    "title": "Win32 System Programming",
+    "author": "Johnson M. Hart",
+    "subject": "Windows / COM / MFC",
+    "price": "500 din",
+    "condition": "Used",
+    "image": "images/win32-system-programming.webp",
+    "sold": false
+  },
+  {
+    "title": "Win32 System Services",
+    "author": "Marshall Brain",
+    "subject": "Windows / COM / MFC",
+    "price": "500 din",
+    "condition": "Used",
+    "image": "images/win32-system-services.webp",
+    "sold": false
+  },
+  {
+    "title": "Multithreading Applications in Win32",
+    "author": "Jim Beveridge, Robert Wiener",
+    "subject": "Windows / COM / MFC",
+    "price": "500 din",
+    "condition": "Used",
+    "image": "images/multithreading-applications-in-win32.webp",
+    "sold": false
+  },
+  {
+    "title": "Programming Windows 95 with MFC",
+    "author": "Jeff Prosise",
+    "subject": "Windows / COM / MFC",
+    "price": "500 din",
+    "condition": "Used",
+    "image": "images/programming-windows-95-with-mfc.webp",
+    "sold": false
+  },
+  {
+    "title": "Visual C++ 5 Biblija",
+    "author": "Paul Lomax, Richard C. Leinecker",
+    "subject": "Windows / COM / MFC",
+    "price": "1200 din",
+    "condition": "Used",
+    "image": "images/visual-cpp-5-biblija.webp",
+    "sold": false
+  },
+  {
+    "title": "Building Internet Applications with Visual C++",
+    "author": "Kate Gregory",
+    "subject": "Windows / COM / MFC",
+    "price": "1000 din",
+    "condition": "Used",
+    "image": "images/building-internet-apps-visual-cpp.webp",
+    "sold": false
+  },
+  {
+    "title": "COM IDL & Interface Design",
+    "author": "Al Major",
+    "subject": "Windows / COM / MFC",
+    "price": "500 din",
+    "condition": "Used",
+    "image": "images/com-idl-interface-design.webp",
+    "sold": false
+  },
+  {
+    "title": "Essential IDL: Interface Design for COM",
+    "author": "Martin Gudgin",
+    "subject": "Windows / COM / MFC",
+    "price": "1000 din",
+    "condition": "Used",
+    "image": "images/essential-idl.webp",
+    "sold": false
+  },
+  {
+    "title": "Developer's Workshop to COM and ATL 3.0",
+    "author": "Andrew W. Troelsen",
+    "subject": "Windows / COM / MFC",
+    "price": "600 din",
+    "condition": "Used",
+    "image": "images/developers-workshop-com-atl-3.webp",
+    "sold": false
+  },
+  {
+    "title": "Beginning ATL 3 COM Programming",
+    "author": "Richard Grimes",
+    "subject": "Windows / COM / MFC",
+    "price": "600 din",
+    "condition": "Used",
+    "image": "images/beginning-atl-3-com-programming.webp",
+    "sold": false
+  },
+  {
+    "title": "Professional ATL COM Programming",
+    "author": "Richard Grimes",
+    "subject": "Windows / COM / MFC",
+    "price": "700 din",
+    "condition": "Used",
+    "image": "images/professional-atl-com-programming.webp",
+    "sold": false
+  },
+  {
+    "title": "Microsoft Windows Internals",
+    "author": "Mark E. Russinovich, David A. Solomon",
+    "subject": "Windows / COM / MFC",
+    "price": "600 din",
+    "condition": "Used",
+    "image": "images/microsoft-windows-internals.webp",
+    "sold": false
+  },
+  {
+    "title": "Rootkits: Subverting the Windows Kernel",
+    "author": "Greg Hoglund, James Butler",
+    "subject": "Security",
+    "price": "500 din",
+    "condition": "Used",
+    "image": "images/rootkits-windows-kernel.webp",
+    "sold": false
+  },
+  {
+    "title": "Communications Programming for Windows 95",
+    "author": "Charles A. Mirho, Andre Terrisse",
+    "subject": "Networking",
+    "price": "500 din",
+    "condition": "Used",
+    "image": "images/communications-programming-windows-95.webp",
+    "sold": false
+  },
+  {
+    "title": "Win32 Network Programming",
+    "author": "Ralph Davis",
+    "subject": "Networking",
+    "price": "500 din",
+    "condition": "Used",
+    "image": "images/win32-network-programming.webp",
+    "sold": false
+  },
+  {
+    "title": "Steal This Code!",
+    "author": "Al Williams",
+    "subject": "Windows / COM / MFC",
+    "price": "1000 din",
+    "condition": "Used",
+    "image": "images/steal-this-code.webp",
+    "sold": false
+  },
+  {
+    "title": "Java Network Programming",
+    "author": "Elliotte Rusty Harold",
+    "subject": "Java",
+    "price": "1000 din",
+    "condition": "Used",
+    "image": "images/java-network-programming.webp",
+    "sold": false
+  },
+  {
+    "title": "Java Thread Programming",
+    "author": "Paul Hyde",
+    "subject": "Java",
+    "price": "800 din",
+    "condition": "Used",
+    "image": "images/java-thread-programming.webp",
+    "sold": false
+  },
+  {
+    "title": "Java 2 Network Protocols Black Book",
+    "author": "Al Williams",
+    "subject": "Java",
+    "price": "800 din",
+    "condition": "Used",
+    "image": "images/java-2-network-protocols-black-book.webp",
+    "sold": false
+  },
+  {
+    "title": "Concurrent Programming in Java",
+    "author": "Doug Lea",
+    "subject": "Java",
+    "price": "700 din",
+    "condition": "Used",
+    "image": "images/concurrent-programming-in-java.webp",
+    "sold": false
+  },
+  {
+    "title": "Programming with UNIX Threads",
+    "author": "Charles J. Northrup",
+    "subject": "Systems & Low-Level",
+    "price": "700 din",
+    "condition": "Used",
+    "image": "images/programming-with-unix-threads.webp",
+    "sold": false
+  },
+  {
+    "title": "Writing UNIX Device Drivers",
+    "author": "George Pajari",
+    "subject": "Systems & Low-Level",
+    "price": "500 din",
+    "condition": "Used",
+    "image": "images/writing-unix-device-drivers.webp",
+    "sold": false
+  },
+  {
+    "title": "Dissecting DOS",
+    "author": "Michael I. Hyman, Michael J. O'Danoffsky",
+    "subject": "Systems & Low-Level",
+    "price": "1500 din",
+    "condition": "Used",
+    "image": "images/dissecting-dos.webp",
+    "sold": false
+  },
+  {
+    "title": "Inner Loops",
+    "author": "Rick Booth",
+    "subject": "Systems & Low-Level",
+    "price": "500 din",
+    "condition": "Used",
+    "image": "images/inner-loops.webp",
+    "sold": false
+  },
+  {
+    "title": "Analysis of Algorithms",
+    "author": "Jeffrey J. McConnell",
+    "subject": "Algorithms & Math",
+    "price": "2000 din",
+    "condition": "Used",
+    "image": "images/analysis-of-algorithms.webp",
+    "sold": false
+  },
+  {
+    "title": "Combinatorial Algorithms",
+    "author": "Donald L. Kreher, Douglas R. Stinson",
+    "subject": "Algorithms & Math",
+    "price": "3000 din",
+    "condition": "Used",
+    "image": "images/combinatorial-algorithms.webp",
+    "sold": false
+  },
+  {
+    "title": "File Structures",
+    "author": "Michael J. Folk, Bill Zoellick",
+    "subject": "Algorithms & Math",
+    "price": "3000 din",
+    "condition": "Used",
+    "image": "images/file-structures.webp",
+    "sold": false
+  },
+  {
+    "title": "Error Control Coding",
+    "author": "Shu Lin, Daniel J. Costello",
+    "subject": "Algorithms & Math",
+    "price": "700 din",
+    "condition": "Used",
+    "image": "images/error-control-coding.webp",
+    "sold": false
+  },
+  {
+    "title": "Baze podataka",
+    "author": "Branislav Lazarević, Zoran Marjanović, Nenad Aničić, Slađan Babarogić",
+    "subject": "Web & Databases",
+    "price": "500 din",
+    "condition": "Used",
+    "image": "images/baze-podataka.webp",
+    "sold": false
+  },
+  {
+    "title": "Object-Oriented Analysis and Design with Applications",
+    "author": "Grady Booch",
+    "subject": "Software Architecture",
+    "price": "700 din",
+    "condition": "Used",
+    "image": "images/ooad-with-applications.webp",
+    "sold": false
+  },
+  {
+    "title": "Compiler Construction",
+    "author": "Niklaus Wirth",
+    "subject": "Systems & Low-Level",
+    "price": "2000 din",
+    "condition": "Used",
+    "image": "images/compiler-construction.webp",
+    "sold": false
+  },
+  {
+    "title": "PHP MySQL Website Programming",
+    "author": "Chris Lea, W. Jason Gilmore et al.",
+    "subject": "Web & Databases",
+    "price": "500 din",
+    "condition": "Used",
+    "image": "images/php-mysql-website-programming.webp",
+    "sold": false
+  },
+  {
+    "title": "Microsoft .NET Framework Programming",
+    "author": "Jeffrey Richter",
+    "subject": ".NET & C#",
+    "price": "400 din",
+    "condition": "Used",
+    "image": "images/microsoft-dotnet-framework-programming.webp",
+    "sold": false
+  },
+  {
+    "title": "C# Izvornik: Praktičan pristup",
+    "author": "Stanley B. Lippman",
+    "subject": ".NET & C#",
+    "price": "500 din",
+    "condition": "Used",
+    "image": "images/csharp-izvornik.webp",
+    "sold": false
+  },
+  {
+    "title": "Visual Basic programiranje grafike",
+    "author": "Rod Stephens",
+    "subject": "Graphics",
+    "price": "600 din",
+    "condition": "Used",
+    "image": "images/visual-basic-programiranje-grafike.webp",
+    "sold": false
+  },
+  {
+    "title": "Digital Copyright Protection",
+    "author": "Peter Wayner",
+    "subject": "Security",
+    "price": "700 din",
+    "condition": "Used",
+    "image": "images/digital-copyright-protection.webp",
+    "sold": false
   }
 ]
