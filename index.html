@@ -25,6 +25,7 @@
       </button>
     </div>
 
+    <!-- Row 1: Search, Subject, Sort -->
     <div class="flex flex-col md:flex-row gap-3">
       <input
               id="searchInput"
@@ -40,7 +41,52 @@
         <option value="all">All Subjects</option>
       </select>
 
-      <label class="flex items-center gap-2 text-sm text-gray-700 cursor-pointer select-none px-1">
+      <select
+              id="sortSelect"
+              class="border rounded-lg px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+      >
+        <option value="default">Sort: Default</option>
+        <option value="price-asc">Price: Low to High</option>
+        <option value="price-desc">Price: High to Low</option>
+        <option value="title-asc">Title: A to Z</option>
+        <option value="title-desc">Title: Z to A</option>
+      </select>
+    </div>
+
+    <!-- Row 2: Price Range, Per Page, Hide Sold -->
+    <div class="flex flex-wrap items-center gap-3 mt-3">
+      <div class="flex items-center gap-2">
+        <input
+                id="minPrice"
+                type="number"
+                min="0"
+                placeholder="Min din"
+                class="w-28 border rounded-lg px-3 py-1.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+        />
+        <span class="text-gray-400 text-sm">–</span>
+        <input
+                id="maxPrice"
+                type="number"
+                min="0"
+                placeholder="Max din"
+                class="w-28 border rounded-lg px-3 py-1.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+        />
+      </div>
+
+      <div class="flex items-center gap-2 text-sm text-gray-700">
+        <label for="perPageSelect">Per page:</label>
+        <select
+                id="perPageSelect"
+                class="border rounded-lg px-2.5 py-1.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+        >
+          <option value="12" selected>12</option>
+          <option value="24">24</option>
+          <option value="48">48</option>
+          <option value="all">All</option>
+        </select>
+      </div>
+
+      <label class="flex items-center gap-2 text-sm text-gray-700 cursor-pointer select-none ml-auto">
         <input id="hideSold" type="checkbox" class="rounded" />
         Hide sold
       </label>
@@ -51,6 +97,9 @@
 <main class="max-w-6xl mx-auto px-4 py-6">
   <div id="bookGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
   <p id="emptyState" class="hidden text-center text-gray-500 py-12">No books match your filters.</p>
+
+  <!-- Pagination -->
+  <nav id="paginationControls" class="mt-8 flex flex-wrap items-center justify-center gap-2"></nav>
 </main>
 
 <!-- Cart Slide-Out Drawer -->
@@ -96,15 +145,23 @@
 
 <script>
   const WEB3FORMS_KEY = "__WEB3FORMS_KEY__";
+  const EUR_TO_DIN = 117; // Used for sorting and price filtering
 
   let allBooks = [];
   let cart = JSON.parse(localStorage.getItem("bookCart") || "[]");
+  let currentPage = 1;
 
   const grid = document.getElementById("bookGrid");
   const emptyState = document.getElementById("emptyState");
+  const paginationControls = document.getElementById("paginationControls");
   const bookCount = document.getElementById("bookCount");
+
   const searchInput = document.getElementById("searchInput");
   const subjectFilter = document.getElementById("subjectFilter");
+  const sortSelect = document.getElementById("sortSelect");
+  const minPriceInput = document.getElementById("minPrice");
+  const maxPriceInput = document.getElementById("maxPrice");
+  const perPageSelect = document.getElementById("perPageSelect");
   const hideSold = document.getElementById("hideSold");
 
   const cartOverlay = document.getElementById("cartOverlay");
@@ -115,6 +172,11 @@
   const orderBtn = document.getElementById("orderBtn");
   const buyerName = document.getElementById("buyerName");
   const buyerContact = document.getElementById("buyerContact");
+
+  function getPriceInDin(priceStr) {
+    const num = parseFloat(priceStr) || 0;
+    return priceStr.toLowerCase().includes("eur") ? num * EUR_TO_DIN : num;
+  }
 
   async function init() {
     const res = await fetch("books.json?t=" + Date.now());
@@ -167,22 +229,56 @@
   function render() {
     const query = searchInput.value.toLowerCase().trim();
     const subject = subjectFilter.value;
+    const sortBy = sortSelect.value;
+    const minPrice = minPriceInput.value !== "" ? parseFloat(minPriceInput.value) : null;
+    const maxPrice = maxPriceInput.value !== "" ? parseFloat(maxPriceInput.value) : null;
     const onlyAvailable = hideSold.checked;
 
-    const filtered = allBooks.filter(b => {
+    let filtered = allBooks.filter(b => {
       const matchesQuery =
               b.title.toLowerCase().includes(query) ||
               b.author.toLowerCase().includes(query);
       const matchesSubject = subject === "all" || b.subject === subject;
       const matchesSold = !onlyAvailable || !b.sold;
-      return matchesQuery && matchesSubject && matchesSold;
+
+      const priceDin = getPriceInDin(b.price);
+      const matchesMin = minPrice === null || priceDin >= minPrice;
+      const matchesMax = maxPrice === null || priceDin <= maxPrice;
+
+      return matchesQuery && matchesSubject && matchesSold && matchesMin && matchesMax;
     });
 
-    bookCount.textContent = `Showing ${filtered.length} of ${allBooks.length} books`;
+    // Sorting
+    if (sortBy === "price-asc") {
+      filtered.sort((a, b) => getPriceInDin(a.price) - getPriceInDin(b.price));
+    } else if (sortBy === "price-desc") {
+      filtered.sort((a, b) => getPriceInDin(b.price) - getPriceInDin(a.price));
+    } else if (sortBy === "title-asc") {
+      filtered.sort((a, b) => a.title.localeCompare(b.title));
+    } else if (sortBy === "title-desc") {
+      filtered.sort((a, b) => b.title.localeCompare(a.title));
+    }
+
+    // Pagination calculation
+    const perPageVal = perPageSelect.value;
+    const perPage = perPageVal === "all" ? filtered.length || 1 : parseInt(perPageVal, 10);
+    const totalPages = Math.max(1, Math.ceil(filtered.length / perPage));
+    if (currentPage > totalPages) currentPage = totalPages;
+
+    const startIdx = (currentPage - 1) * perPage;
+    const pageBooks = filtered.slice(startIdx, startIdx + perPage);
+
+    if (filtered.length === 0) {
+      bookCount.textContent = `Showing 0 of ${allBooks.length} books`;
+    } else {
+      const endIdx = Math.min(startIdx + pageBooks.length, filtered.length);
+      bookCount.textContent = `Showing ${startIdx + 1}–${endIdx} of ${filtered.length} books`;
+    }
+
     grid.innerHTML = "";
     emptyState.classList.toggle("hidden", filtered.length > 0);
 
-    filtered.forEach(book => {
+    pageBooks.forEach(book => {
       const inCart = cart.includes(book.title);
       const card = document.createElement("div");
       card.className = `bg-white rounded-xl border overflow-hidden flex flex-col shadow-sm ${book.sold ? "opacity-60" : ""}`;
@@ -229,6 +325,42 @@
     document.querySelectorAll(".cart-toggle-btn").forEach(btn => {
       btn.addEventListener("click", () => toggleCartItem(btn.dataset.title));
     });
+
+    renderPagination(totalPages, filtered.length);
+  }
+
+  function renderPagination(totalPages, totalItems) {
+    paginationControls.innerHTML = "";
+    if (totalItems === 0 || totalPages <= 1) return;
+
+    const createBtn = (label, page, isActive = false, isDisabled = false) => {
+      const btn = document.createElement("button");
+      btn.textContent = label;
+      btn.disabled = isDisabled;
+      btn.className = `px-3 py-1.5 rounded-lg text-sm font-medium border transition ${
+              isActive
+                      ? "bg-blue-600 text-white border-blue-600"
+                      : isDisabled
+                              ? "bg-gray-100 text-gray-400 border-gray-200 cursor-not-allowed"
+                              : "bg-white text-gray-700 border-gray-300 hover:bg-gray-100"
+      }`;
+      if (!isDisabled && !isActive) {
+        btn.addEventListener("click", () => {
+          currentPage = page;
+          render();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+      return btn;
+    };
+
+    paginationControls.appendChild(createBtn("Prev", currentPage - 1, false, currentPage === 1));
+
+    for (let i = 1; i <= totalPages; i++) {
+      paginationControls.appendChild(createBtn(String(i), i, i === currentPage, false));
+    }
+
+    paginationControls.appendChild(createBtn("Next", currentPage + 1, false, currentPage === totalPages));
   }
 
   function renderCart() {
@@ -333,13 +465,22 @@
     }
   });
 
+  function onFilterChange() {
+    currentPage = 1;
+    render();
+  }
+
   document.getElementById("openCartBtn").addEventListener("click", openCart);
   document.getElementById("closeCartBtn").addEventListener("click", closeCart);
   cartOverlay.addEventListener("click", closeCart);
 
-  searchInput.addEventListener("input", render);
-  subjectFilter.addEventListener("change", render);
-  hideSold.addEventListener("change", render);
+  searchInput.addEventListener("input", onFilterChange);
+  subjectFilter.addEventListener("change", onFilterChange);
+  sortSelect.addEventListener("change", onFilterChange);
+  minPriceInput.addEventListener("input", onFilterChange);
+  maxPriceInput.addEventListener("input", onFilterChange);
+  perPageSelect.addEventListener("change", onFilterChange);
+  hideSold.addEventListener("change", onFilterChange);
 
   init();
 </script>
